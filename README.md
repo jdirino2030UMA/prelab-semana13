@@ -1,7 +1,7 @@
 # Prelaboratorio Semana 13
 
-- **Nombre:** (tu nombre)
-- **Carrera:** (tu carrera)
+- **Nombre:** Jeanpaul Dirino
+- **Carrera:** Ingeniería Mecatrónica
 
 Prototipo de la plataforma de cursos. `Curso` es la clase base y guarda la lista de inscritos.
 `CursoGrabado` y `CursoEnVivo` heredan de `Curso` y cada uno redefine `resumen()`.
